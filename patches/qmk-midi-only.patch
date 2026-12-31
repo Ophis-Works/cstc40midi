@@ -1,0 +1,250 @@
+diff --git a/builddefs/show_options.mk b/builddefs/show_options.mk
+index ab1208ae..6fe7c69a 100644
+--- a/builddefs/show_options.mk
++++ b/builddefs/show_options.mk
+@@ -22,6 +22,7 @@ HARDWARE_OPTION_NAMES = \
+   RGB_MATRIX_DRIVER \
+   CIE1931_CURVE \
+   MIDI_ENABLE \
++  MIDI_ONLY \
+   BLUETOOTH_ENABLE \
+   BLUETOOTH_DRIVER \
+   AUDIO_ENABLE \
+diff --git a/tmk_core/protocol.mk b/tmk_core/protocol.mk
+index 81520c1b..e9af2297 100644
+--- a/tmk_core/protocol.mk
++++ b/tmk_core/protocol.mk
+@@ -92,5 +92,15 @@ ifeq ($(strip $(USB_HID_ENABLE)), yes)
+     include $(TMK_DIR)/protocol/usb_hid/usb_hid.mk
+ endif
+ 
++ifeq ($(strip $(MIDI_ONLY)), yes)
++    ifneq ($(strip $(MIDI_ENABLE)), yes)
++        $(error MIDI_ONLY = yes requires MIDI_ENABLE = yes)
++    endif
++    ifeq ($(strip $(KEYBOARD_SHARED_EP)), yes)
++        $(error MIDI_ONLY = yes cannot be combined with KEYBOARD_SHARED_EP = yes)
++    endif
++    OPT_DEFS += -DUSB_MIDI_ONLY
++endif
++
+ # Search Path
+ VPATH += $(TMK_DIR)/protocol
+diff --git a/tmk_core/protocol/chibios/usb_endpoints.c b/tmk_core/protocol/chibios/usb_endpoints.c
+index 58872673..56a7c52e 100644
+--- a/tmk_core/protocol/chibios/usb_endpoints.c
++++ b/tmk_core/protocol/chibios/usb_endpoints.c
+@@ -48,7 +48,7 @@ usb_endpoint_in_t usb_endpoints_in[USB_ENDPOINT_IN_COUNT] = {
+ #endif
+ // clang-format on
+ 
+-#if !defined(KEYBOARD_SHARED_EP)
++#if !defined(KEYBOARD_SHARED_EP) && !defined(USB_MIDI_ONLY)
+     [USB_ENDPOINT_IN_KEYBOARD] = QMK_USB_ENDPOINT_IN(USB_EP_MODE_TYPE_INTR, KEYBOARD_EPSIZE, KEYBOARD_IN_EPNUM, KEYBOARD_IN_CAPACITY, NULL, QMK_USB_REPORT_STORAGE_DEFAULT(sizeof(report_keyboard_t))),
+ #endif
+ 
+@@ -103,7 +103,7 @@ usb_endpoint_in_t usb_endpoints_in[USB_ENDPOINT_IN_COUNT] = {
+ };
+ 
+ usb_endpoint_in_lut_t usb_endpoint_interface_lut[TOTAL_INTERFACES] = {
+-#if !defined(KEYBOARD_SHARED_EP)
++#if !defined(KEYBOARD_SHARED_EP) && !defined(USB_MIDI_ONLY)
+     [KEYBOARD_INTERFACE] = USB_ENDPOINT_IN_KEYBOARD,
+ #endif
+ 
+diff --git a/tmk_core/protocol/chibios/usb_endpoints.h b/tmk_core/protocol/chibios/usb_endpoints.h
+index 4662db39..84ae7e88 100644
+--- a/tmk_core/protocol/chibios/usb_endpoints.h
++++ b/tmk_core/protocol/chibios/usb_endpoints.h
+@@ -70,7 +70,7 @@ typedef enum {
+     USB_ENDPOINT_IN_SHARED,
+ #endif
+ 
+-#if !defined(KEYBOARD_SHARED_EP)
++#if !defined(KEYBOARD_SHARED_EP) && !defined(USB_MIDI_ONLY)
+     USB_ENDPOINT_IN_KEYBOARD,
+ #endif
+ 
+diff --git a/tmk_core/protocol/chibios/usb_main.c b/tmk_core/protocol/chibios/usb_main.c
+index d450ec4c..6d02a859 100644
+--- a/tmk_core/protocol/chibios/usb_main.c
++++ b/tmk_core/protocol/chibios/usb_main.c
+@@ -231,8 +231,11 @@ static void usb_event_cb(USBDriver *usbp, usbevent_t event) {
+  * Other Device    Required    Optional    Optional    Optional    Optional    Optional
+  */
+ 
++#if !defined(USB_MIDI_ONLY) || defined(VIRTSER_ENABLE)
+ static uint8_t _Alignas(4) control_out_buf[FIXED_CONTROL_ENDPOINT_SIZE]; // Some low level drivers copy a whole control packet regardless of the requested transfer size. Shared by all EP0 OUT handlers; ChibiOS runs one control transfer at a time.
++#endif
+ 
++#ifndef USB_MIDI_ONLY
+ static void set_led_transfer_cb(USBDriver *usbp) {
+     usb_control_request_t *setup = (usb_control_request_t *)usbp->setup;
+ 
+@@ -245,10 +248,12 @@ static void set_led_transfer_cb(USBDriver *usbp) {
+         usb_device_state_set_leds(control_out_buf[0]);
+     }
+ }
++#endif /* !USB_MIDI_ONLY */
+ 
+ static bool usb_requests_hook_cb(USBDriver *usbp) {
+     usb_control_request_t *setup = (usb_control_request_t *)usbp->setup;
+ 
++#ifndef USB_MIDI_ONLY
+     /* Handle HID class specific requests */
+     if ((setup->bmRequestType & (USB_RTYPE_TYPE_MASK | USB_RTYPE_RECIPIENT_MASK)) == (USB_RTYPE_TYPE_CLASS | USB_RTYPE_RECIPIENT_INTERFACE)) {
+         switch (setup->bmRequestType & USB_RTYPE_DIR_MASK) {
+@@ -294,6 +299,7 @@ static bool usb_requests_hook_cb(USBDriver *usbp) {
+                 break;
+         }
+     }
++#endif /* !USB_MIDI_ONLY */
+ 
+     /* Handle the Get_Descriptor Request for HID class, which is not handled by
+      * the ChibiOS USB driver */
+@@ -435,12 +441,17 @@ static bool receive_report(usb_endpoint_out_lut_t endpoint, void *report, size_t
+ }
+ 
+ void send_keyboard(report_keyboard_t *report) {
++#ifdef USB_MIDI_ONLY
++    // MIDI-only build: there is no HID keyboard interface or endpoint.
++    (void)report;
++#else
+     /* If we're in Boot Protocol, don't send any report ID or other funky fields */
+     if (usb_device_state_get_protocol() == USB_PROTOCOL_BOOT) {
+         send_report(USB_ENDPOINT_IN_KEYBOARD, &report->mods, 8);
+     } else {
+         send_report(USB_ENDPOINT_IN_KEYBOARD, report, KEYBOARD_REPORT_SIZE);
+     }
++#endif
+ }
+ 
+ void send_nkro(report_nkro_t *report) {
+diff --git a/tmk_core/protocol/usb_descriptor.c b/tmk_core/protocol/usb_descriptor.c
+index f83f3c6b..1cd26d7a 100644
+--- a/tmk_core/protocol/usb_descriptor.c
++++ b/tmk_core/protocol/usb_descriptor.c
+@@ -65,12 +65,13 @@
+ /*
+  * HID report descriptors
+  */
+-#ifdef KEYBOARD_SHARED_EP
++#ifndef USB_MIDI_ONLY
++#    ifdef KEYBOARD_SHARED_EP
+ const USB_Descriptor_HIDReport_Datatype_t PROGMEM SharedReport[] = {
+-#    define SHARED_REPORT_STARTED
+-#else
++#        define SHARED_REPORT_STARTED
++#    else
+ const USB_Descriptor_HIDReport_Datatype_t PROGMEM KeyboardReport[] = {
+-#endif
++#    endif
+     HID_RI_USAGE_PAGE(8, 0x01),        // Generic Desktop
+     HID_RI_USAGE(8, 0x06),             // Keyboard
+     HID_RI_COLLECTION(8, 0x01),        // Application
+@@ -114,9 +115,10 @@ const USB_Descriptor_HIDReport_Datatype_t PROGMEM KeyboardReport[] = {
+         HID_RI_REPORT_SIZE(8, 0x03),
+         HID_RI_OUTPUT(8, HID_IOF_CONSTANT),
+     HID_RI_END_COLLECTION(0),
+-#ifndef KEYBOARD_SHARED_EP
++#    ifndef KEYBOARD_SHARED_EP
+ };
+-#endif
++#    endif
++#endif /* !USB_MIDI_ONLY */
+ 
+ #ifdef MOUSE_ENABLE
+ #    ifndef MOUSE_SHARED_EP
+@@ -576,7 +578,7 @@ const USB_Descriptor_Configuration_t PROGMEM ConfigurationDescriptor = {
+         .ConfigAttributes       = (USB_CONFIG_ATTR_RESERVED | USB_CONFIG_ATTR_REMOTEWAKEUP),
+         .MaxPowerConsumption    = USB_CONFIG_POWER_MA(USB_MAX_POWER_CONSUMPTION)
+     },
+-#ifndef KEYBOARD_SHARED_EP
++#if !defined(KEYBOARD_SHARED_EP) && !defined(USB_MIDI_ONLY)
+     /*
+      * Keyboard
+      */
+@@ -1317,7 +1319,7 @@ uint16_t get_usb_descriptor(const uint16_t wValue, const uint16_t wIndex, const
+             break;
+         case HID_DTYPE_HID:
+             switch (wIndex) {
+-#ifndef KEYBOARD_SHARED_EP
++#if !defined(KEYBOARD_SHARED_EP) && !defined(USB_MIDI_ONLY)
+                 case KEYBOARD_INTERFACE:
+                     Address = &ConfigurationDescriptor.Keyboard_HID;
+                     Size    = sizeof(USB_HID_Descriptor_HID_t);
+@@ -1381,7 +1383,7 @@ uint16_t get_usb_descriptor(const uint16_t wValue, const uint16_t wIndex, const
+             break;
+         case HID_DTYPE_Report:
+             switch (wIndex) {
+-#ifndef KEYBOARD_SHARED_EP
++#if !defined(KEYBOARD_SHARED_EP) && !defined(USB_MIDI_ONLY)
+                 case KEYBOARD_INTERFACE:
+                     Address = &KeyboardReport;
+                     Size    = sizeof(KeyboardReport);
+diff --git a/tmk_core/protocol/usb_descriptor.h b/tmk_core/protocol/usb_descriptor.h
+index 27058b7c..c34733c7 100644
+--- a/tmk_core/protocol/usb_descriptor.h
++++ b/tmk_core/protocol/usb_descriptor.h
+@@ -52,22 +52,26 @@
+ #    endif
+ #endif
+ 
++#if defined(USB_MIDI_ONLY) && defined(KEYBOARD_SHARED_EP)
++#    error "USB_MIDI_ONLY cannot be combined with KEYBOARD_SHARED_EP"
++#endif
++
+ /*
+  * USB descriptor structure
+  */
+ typedef struct {
+     USB_Descriptor_Configuration_Header_t Config;
+ 
+-#ifndef KEYBOARD_SHARED_EP
+-    // Keyboard HID Interface
+-    USB_Descriptor_Interface_t Keyboard_Interface;
+-    USB_HID_Descriptor_HID_t   Keyboard_HID;
+-    USB_Descriptor_Endpoint_t  Keyboard_INEndpoint;
+-#else
++#if defined(KEYBOARD_SHARED_EP)
+     // Shared Interface
+     USB_Descriptor_Interface_t Shared_Interface;
+     USB_HID_Descriptor_HID_t   Shared_HID;
+     USB_Descriptor_Endpoint_t  Shared_INEndpoint;
++#elif !defined(USB_MIDI_ONLY)
++    // Keyboard HID Interface
++    USB_Descriptor_Interface_t Keyboard_Interface;
++    USB_HID_Descriptor_HID_t   Keyboard_HID;
++    USB_Descriptor_Endpoint_t  Keyboard_INEndpoint;
+ #endif
+ 
+ #ifdef RAW_ENABLE
+@@ -157,11 +161,11 @@ typedef struct {
+  * Interface indexes
+  */
+ enum usb_interfaces {
+-#ifndef KEYBOARD_SHARED_EP
+-    KEYBOARD_INTERFACE,
+-#else
++#if defined(KEYBOARD_SHARED_EP)
+     SHARED_INTERFACE,
+ #    define KEYBOARD_INTERFACE SHARED_INTERFACE
++#elif !defined(USB_MIDI_ONLY)
++    KEYBOARD_INTERFACE,
+ #endif
+ 
+ // It is important that the Raw HID interface is at a constant
+@@ -217,10 +221,10 @@ enum usb_interfaces {
+ enum usb_endpoints {
+     __unused_epnum__ = NEXT_EPNUM, // Endpoint numbering starts at 1
+ 
+-#ifndef KEYBOARD_SHARED_EP
+-    KEYBOARD_IN_EPNUM = NEXT_EPNUM,
+-#else
++#if defined(KEYBOARD_SHARED_EP)
+ #    define KEYBOARD_IN_EPNUM SHARED_IN_EPNUM
++#elif !defined(USB_MIDI_ONLY)
++    KEYBOARD_IN_EPNUM = NEXT_EPNUM,
+ #endif
+ 
+ #if defined(MOUSE_ENABLE) && !defined(MOUSE_SHARED_EP)
