@@ -1,0 +1,20 @@
+# Local tooling / generated state
+.venv/
+.cstc40-rev
+.cstc40-keyboard
+.build-host/
+dist/
+__pycache__/
+*.pyc
+
+# Local untracked notes
+PLAN.md
+
+# Firmware build outputs / binaries
+*.bin
+*.uf2
+*.hex
+*.elf
+*.o
+*.a
+*.so
