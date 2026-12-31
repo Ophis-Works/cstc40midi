@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="700" viewBox="0 0 1460 700" role="img">
+<title>CSTC40 MIDI: Pitch config layer</title>
+<rect x="0" y="0" width="1460" height="700" rx="0" fill="#0b1118" stroke="none" stroke-width="1.5"/>
+<text x="40" y="48" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="30" font-weight="700" fill="#eaf5ff" text-anchor="start" opacity="1">CSTC40 MIDI: Pitch config layer</text>
+<text x="40" y="78" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="normal" fill="#9db6cb" text-anchor="start" opacity="1">From Play: hold MODE for momentary Pitch config, release to return; tap MODE to lock it. Tap MODE in Pitch config → MIDI config.</text>
+<text x="28" y="156" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 0</text>
+<text x="28" y="176" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" fill="#819bb0" text-anchor="start" opacity="1">highest row</text>
+<g>
+<title>Pitch config row 0, col 0: root C (selected)</title>
+<rect x="118" y="118" width="100" height="86" rx="12" fill="#ffffff" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">C</text>
+</g>
+<g>
+<title>Pitch config row 0, col 1: root C#</title>
+<rect x="226" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">C#</text>
+</g>
+<g>
+<title>Pitch config row 0, col 2: root D</title>
+<rect x="334" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">D</text>
+</g>
+<g>
+<title>Pitch config row 0, col 3: root D#</title>
+<rect x="442" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">D#</text>
+</g>
+<g>
+<title>Pitch config row 0, col 4: root E</title>
+<rect x="550" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">E</text>
+</g>
+<g>
+<title>Pitch config row 0, col 5: root F</title>
+<rect x="658" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="708.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">F</text>
+</g>
+<g>
+<title>Pitch config row 0, col 6: root F#</title>
+<rect x="766" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="816.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">F#</text>
+</g>
+<g>
+<title>Pitch config row 0, col 7: root G</title>
+<rect x="874" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">G</text>
+</g>
+<g>
+<title>Pitch config row 0, col 8: root G#</title>
+<rect x="982" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">G#</text>
+</g>
+<g>
+<title>Pitch config row 0, col 9: root A</title>
+<rect x="1090" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">A</text>
+</g>
+<g>
+<title>Pitch config row 0, col 10: root A#</title>
+<rect x="1198" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">A#</text>
+</g>
+<g>
+<title>Pitch config row 0, col 11: root B</title>
+<rect x="1306" y="118" width="100" height="86" rx="12" fill="#001840" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">B</text>
+</g>
+<text x="28" y="252" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 1</text>
+<g>
+<title>Pitch config row 1, col 0: scale Chromatic (selected)</title>
+<rect x="118" y="214" width="100" height="86" rx="12" fill="#ffffff" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">Chr</text>
+</g>
+<g>
+<title>Pitch config row 1, col 1: scale Major</title>
+<rect x="226" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Maj</text>
+</g>
+<g>
+<title>Pitch config row 1, col 2: scale Natural Minor</title>
+<rect x="334" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Min</text>
+</g>
+<g>
+<title>Pitch config row 1, col 3: scale Harmonic Minor</title>
+<rect x="442" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Hmn</text>
+</g>
+<g>
+<title>Pitch config row 1, col 4: scale Dorian</title>
+<rect x="550" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Dor</text>
+</g>
+<g>
+<title>Pitch config row 1, col 5: scale Phrygian</title>
+<rect x="658" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="708.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Phr</text>
+</g>
+<g>
+<title>Pitch config row 1, col 6: scale Lydian</title>
+<rect x="766" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="816.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Lyd</text>
+</g>
+<g>
+<title>Pitch config row 1, col 7: scale Mixolydian</title>
+<rect x="874" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Mix</text>
+</g>
+<g>
+<title>Pitch config row 1, col 8: scale Locrian</title>
+<rect x="982" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Loc</text>
+</g>
+<g>
+<title>Pitch config row 1, col 9: scale Major Pentatonic</title>
+<rect x="1090" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">MajP</text>
+</g>
+<g>
+<title>Pitch config row 1, col 10: scale Minor Pentatonic</title>
+<rect x="1198" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">MinP</text>
+</g>
+<g>
+<title>Pitch config row 1, col 11: scale Blues</title>
+<rect x="1306" y="214" width="100" height="86" rx="12" fill="#003014" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">Blu</text>
+</g>
+<text x="28" y="348" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 2</text>
+<text x="28" y="368" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" fill="#819bb0" text-anchor="start" opacity="1">lowest row</text>
+<g>
+<title>Pitch config row 2, col 0: base octave -1</title>
+<rect x="118" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">-1</text>
+</g>
+<g>
+<title>Pitch config row 2, col 1: base octave 0</title>
+<rect x="226" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">0</text>
+</g>
+<g>
+<title>Pitch config row 2, col 2: base octave 1</title>
+<rect x="334" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">1</text>
+</g>
+<g>
+<title>Pitch config row 2, col 3: base octave 2</title>
+<rect x="442" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">2</text>
+</g>
+<g>
+<title>Pitch config row 2, col 4: base octave 3</title>
+<rect x="550" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">3</text>
+</g>
+<g>
+<title>Pitch config row 2, col 5: base octave 4 (selected)</title>
+<rect x="658" y="310" width="100" height="86" rx="12" fill="#ffffff" stroke="#081722" stroke-width="1.5"/>
+<text x="708.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">4</text>
+</g>
+<g>
+<title>Pitch config row 2, col 6: base octave 5</title>
+<rect x="766" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="816.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">5</text>
+</g>
+<g>
+<title>Pitch config row 2, col 7: base octave 6</title>
+<rect x="874" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">6</text>
+</g>
+<g>
+<title>Pitch config row 2, col 8: base octave 7</title>
+<rect x="982" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">7</text>
+</g>
+<g>
+<title>Pitch config row 2, col 9: base octave 8</title>
+<rect x="1090" y="310" width="100" height="86" rx="12" fill="#281040" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">8</text>
+</g>
+<g>
+<title>Row 2, key 10: non-option cell (off)</title>
+<rect x="1198" y="310" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>Row 2, key 11: non-option cell (off)</title>
+<rect x="1306" y="310" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<text x="28" y="444" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 3</text>
+<text x="28" y="464" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" fill="#819bb0" text-anchor="start" opacity="1">function row</text>
+<g>
+<title>Row 3, key 0: non-option cell (off)</title>
+<rect x="118" y="406" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>Row 3, key 1: non-option cell (off)</title>
+<rect x="226" y="406" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>Row 3, key 2: non-option cell (off)</title>
+<rect x="334" y="406" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>Row 3, key 3: non-option cell (off)</title>
+<rect x="442" y="406" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>Row 3, key 4: non-option cell (off)</title>
+<rect x="550" y="406" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>MODE (2u spacebar): hold for momentary Pitch config; tap to lock / cycle config pages</title>
+<rect x="658" y="406" width="208" height="86" rx="12" fill="#00e1ff" stroke="#081722" stroke-width="1.5"/>
+<text x="762.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">MODE</text>
+<text x="762.0" y="461" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.3" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.9">hold: momentary Pitch</text>
+<text x="762.0" y="474" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.3" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.9">tap: next page</text>
+</g>
+<g>
+<title>Row 3, key 7: non-option cell (off)</title>
+<rect x="874" y="406" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>Row 3, key 8: non-option cell (off)</title>
+<rect x="982" y="406" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>Row 3, key 9: non-option cell (off)</title>
+<rect x="1090" y="406" width="100" height="86" rx="12" fill="#071018" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1"></text>
+</g>
+<g>
+<title>RST: hold 1 s to reset defaults</title>
+<rect x="1198" y="406" width="100" height="86" rx="12" fill="#ff9600" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="21" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">RST</text>
+</g>
+<g>
+<title>PANIC: all-channels panic</title>
+<rect x="1306" y="406" width="100" height="86" rx="12" fill="#dc0000" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="452" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">PANIC</text>
+</g>
+<rect x="36" y="522" width="1388" height="154" rx="14" fill="#0f1a24" stroke="#243546" stroke-width="1.5"/>
+<rect x="60" y="538" width="18" height="18" rx="4" fill="#001840" stroke="#08131c" stroke-width="1.5"/>
+<text x="86" y="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="normal" fill="#d9e8f5" text-anchor="start" opacity="1">root</text>
+<rect x="135" y="538" width="18" height="18" rx="4" fill="#003014" stroke="#08131c" stroke-width="1.5"/>
+<text x="161" y="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="normal" fill="#d9e8f5" text-anchor="start" opacity="1">scale</text>
+<rect x="217" y="538" width="18" height="18" rx="4" fill="#281040" stroke="#08131c" stroke-width="1.5"/>
+<text x="243" y="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="normal" fill="#d9e8f5" text-anchor="start" opacity="1">base octave</text>
+<rect x="337" y="538" width="18" height="18" rx="4" fill="#ff9600" stroke="#08131c" stroke-width="1.5"/>
+<text x="363" y="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="normal" fill="#d9e8f5" text-anchor="start" opacity="1">RST</text>
+<rect x="406" y="538" width="18" height="18" rx="4" fill="#dc0000" stroke="#08131c" stroke-width="1.5"/>
+<text x="432" y="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="normal" fill="#d9e8f5" text-anchor="start" opacity="1">PANIC</text>
+<rect x="488" y="538" width="18" height="18" rx="4" fill="#00e1ff" stroke="#08131c" stroke-width="1.5"/>
+<text x="514" y="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="normal" fill="#d9e8f5" text-anchor="start" opacity="1">MODE</text>
+<text x="60" y="584" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.2" font-weight="normal" fill="#a9c4da" text-anchor="start" opacity="1">Row 0 = root C…B  ·  Row 1 = scale  ·  Row 2 cols 0–9 = base octave -1…8  ·  Row 3: MODE, RST (col 10), PANIC (col 11).</text>
+<text x="60" y="605" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.2" font-weight="normal" fill="#a9c4da" text-anchor="start" opacity="1">Selected option = bright fill; unselected option = dim fill; dark cells = no option on this layer.</text>
+<text x="60" y="626" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.2" font-weight="normal" fill="#a9c4da" text-anchor="start" opacity="1">Current selection shown: root C · Chromatic · base octave 4. Options apply to new notes; held notes keep their pitch and channel.</text>
+<text x="60" y="647" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.2" font-weight="normal" fill="#a9c4da" text-anchor="start" opacity="1">MODE (2u spacebar): hold = momentary Pitch config · tap = stay in Pitch config · tap while already in config = next page / Play.</text>
+</svg>

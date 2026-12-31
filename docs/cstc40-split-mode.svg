@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="700" viewBox="0 0 1460 700" role="img" aria-labelledby="title desc">
+<title id="title">CSTC40 MIDI split mode</title>
+<desc id="desc">C Major split example: physical left columns 0 to 5 and physical right columns 6 to 11 each play the same 18-note sequence C3 to F5 on channel 1 and channel 2 respectively. Row 3 is the normal function row.</desc>
+<rect x="0" y="0" width="1460" height="700" rx="0" fill="#0b1118" stroke="none" stroke-width="1.5"/>
+<text x="40" y="48" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="30" font-weight="700" fill="#eaf5ff" text-anchor="start" opacity="1">CSTC40 MIDI: Split mode</text>
+<text x="40" y="78" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="normal" fill="#9db6cb" text-anchor="start" opacity="1">C Major · base octave 4 · each physical half plays the same 18 notes C3–F5 · left cols 0–5 → ch 1 (blue) · right cols 6–11 → ch 2 (yellow)</text>
+<text x="28" y="156" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 0</text>
+<text x="28" y="176" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" fill="#819bb0" text-anchor="start" opacity="1">highest row</text>
+<text x="28" y="252" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 1</text>
+<text x="28" y="348" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 2</text>
+<text x="28" y="368" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" fill="#819bb0" text-anchor="start" opacity="1">lowest row</text>
+<g>
+<title>Row 0, key 0: A4: note, half slot 12, channel 1</title>
+<rect x="118" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="208" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 12</text>
+<text x="168.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">A4</text>
+<text x="168.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s12</text>
+</g>
+<g>
+<title>Row 0, key 1: B4: note, half slot 13, channel 1</title>
+<rect x="226" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="316" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 13</text>
+<text x="276.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">B4</text>
+<text x="276.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s13</text>
+</g>
+<g>
+<title>Row 0, key 2: C5: root, half slot 14, channel 1</title>
+<rect x="334" y="118" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="424" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#05141e" text-anchor="end" opacity="0.62">slot 14</text>
+<text x="384.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">C5</text>
+<text x="384.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">root</text>
+</g>
+<g>
+<title>Row 0, key 3: D5: note, half slot 15, channel 1</title>
+<rect x="442" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="532" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 15</text>
+<text x="492.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">D5</text>
+<text x="492.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s15</text>
+</g>
+<g>
+<title>Row 0, key 4: E5: note, half slot 16, channel 1</title>
+<rect x="550" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="640" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 16</text>
+<text x="600.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">E5</text>
+<text x="600.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s16</text>
+</g>
+<g>
+<title>Row 0, key 5: F5: note, half slot 17, channel 1</title>
+<rect x="658" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="748" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 17</text>
+<text x="708.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">F5</text>
+<text x="708.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s17</text>
+</g>
+<g>
+<title>Row 0, key 6: A4: note, half slot 12, channel 2</title>
+<rect x="766" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="856" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 12</text>
+<text x="816.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">A4</text>
+<text x="816.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s12</text>
+</g>
+<g>
+<title>Row 0, key 7: B4: note, half slot 13, channel 2</title>
+<rect x="874" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="964" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 13</text>
+<text x="924.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">B4</text>
+<text x="924.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s13</text>
+</g>
+<g>
+<title>Row 0, key 8: C5: root, half slot 14, channel 2</title>
+<rect x="982" y="118" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="1072" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#05141e" text-anchor="end" opacity="0.62">slot 14</text>
+<text x="1032.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">C5</text>
+<text x="1032.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">root</text>
+</g>
+<g>
+<title>Row 0, key 9: D5: note, half slot 15, channel 2</title>
+<rect x="1090" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1180" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 15</text>
+<text x="1140.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">D5</text>
+<text x="1140.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s15</text>
+</g>
+<g>
+<title>Row 0, key 10: E5: note, half slot 16, channel 2</title>
+<rect x="1198" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1288" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 16</text>
+<text x="1248.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">E5</text>
+<text x="1248.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s16</text>
+</g>
+<g>
+<title>Row 0, key 11: F5: note, half slot 17, channel 2</title>
+<rect x="1306" y="118" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1396" y="136" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 17</text>
+<text x="1356.0" y="164" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">F5</text>
+<text x="1356.0" y="186" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s17</text>
+</g>
+<g>
+<title>Row 1, key 0: B3: note, half slot 6, channel 1</title>
+<rect x="118" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="208" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 6</text>
+<text x="168.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">B3</text>
+<text x="168.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s6</text>
+</g>
+<g>
+<title>Row 1, key 1: C4: base-octave root, half slot 7, channel 1</title>
+<rect x="226" y="214" width="100" height="86" rx="12" fill="#00d74b" stroke="#081722" stroke-width="1.5"/>
+<text x="316" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#05141e" text-anchor="end" opacity="0.62">slot 7</text>
+<text x="276.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">C4</text>
+<text x="276.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">base root · C4</text>
+</g>
+<g>
+<title>Row 1, key 2: D4: note, half slot 8, channel 1</title>
+<rect x="334" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="424" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 8</text>
+<text x="384.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">D4</text>
+<text x="384.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s8</text>
+</g>
+<g>
+<title>Row 1, key 3: E4: note, half slot 9, channel 1</title>
+<rect x="442" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="532" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 9</text>
+<text x="492.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">E4</text>
+<text x="492.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s9</text>
+</g>
+<g>
+<title>Row 1, key 4: F4: note, half slot 10, channel 1</title>
+<rect x="550" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="640" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 10</text>
+<text x="600.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">F4</text>
+<text x="600.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s10</text>
+</g>
+<g>
+<title>Row 1, key 5: G4: note, half slot 11, channel 1</title>
+<rect x="658" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="748" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 11</text>
+<text x="708.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">G4</text>
+<text x="708.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s11</text>
+</g>
+<g>
+<title>Row 1, key 6: B3: note, half slot 6, channel 2</title>
+<rect x="766" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="856" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 6</text>
+<text x="816.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">B3</text>
+<text x="816.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s6</text>
+</g>
+<g>
+<title>Row 1, key 7: C4: base-octave root, half slot 7, channel 2</title>
+<rect x="874" y="214" width="100" height="86" rx="12" fill="#00d74b" stroke="#081722" stroke-width="1.5"/>
+<text x="964" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#05141e" text-anchor="end" opacity="0.62">slot 7</text>
+<text x="924.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">C4</text>
+<text x="924.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">base root · C4</text>
+</g>
+<g>
+<title>Row 1, key 8: D4: note, half slot 8, channel 2</title>
+<rect x="982" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1072" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 8</text>
+<text x="1032.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">D4</text>
+<text x="1032.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s8</text>
+</g>
+<g>
+<title>Row 1, key 9: E4: note, half slot 9, channel 2</title>
+<rect x="1090" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1180" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 9</text>
+<text x="1140.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">E4</text>
+<text x="1140.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s9</text>
+</g>
+<g>
+<title>Row 1, key 10: F4: note, half slot 10, channel 2</title>
+<rect x="1198" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1288" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 10</text>
+<text x="1248.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">F4</text>
+<text x="1248.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s10</text>
+</g>
+<g>
+<title>Row 1, key 11: G4: note, half slot 11, channel 2</title>
+<rect x="1306" y="214" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1396" y="232" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 11</text>
+<text x="1356.0" y="260" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">G4</text>
+<text x="1356.0" y="282" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s11</text>
+</g>
+<g>
+<title>Row 2, key 0: C3: root, half slot 0, channel 1</title>
+<rect x="118" y="310" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="208" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#05141e" text-anchor="end" opacity="0.62">slot 0</text>
+<text x="168.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">C3</text>
+<text x="168.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">root</text>
+</g>
+<g>
+<title>Row 2, key 1: D3: note, half slot 1, channel 1</title>
+<rect x="226" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="316" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 1</text>
+<text x="276.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">D3</text>
+<text x="276.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s1</text>
+</g>
+<g>
+<title>Row 2, key 2: E3: note, half slot 2, channel 1</title>
+<rect x="334" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="424" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 2</text>
+<text x="384.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">E3</text>
+<text x="384.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s2</text>
+</g>
+<g>
+<title>Row 2, key 3: F3: note, half slot 3, channel 1</title>
+<rect x="442" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="532" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 3</text>
+<text x="492.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">F3</text>
+<text x="492.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s3</text>
+</g>
+<g>
+<title>Row 2, key 4: G3: note, half slot 4, channel 1</title>
+<rect x="550" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="640" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 4</text>
+<text x="600.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">G3</text>
+<text x="600.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s4</text>
+</g>
+<g>
+<title>Row 2, key 5: A3: note, half slot 5, channel 1</title>
+<rect x="658" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="748" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 5</text>
+<text x="708.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">A3</text>
+<text x="708.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s5</text>
+</g>
+<g>
+<title>Row 2, key 6: C3: root, half slot 0, channel 2</title>
+<rect x="766" y="310" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="856" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#05141e" text-anchor="end" opacity="0.62">slot 0</text>
+<text x="816.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">C3</text>
+<text x="816.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">root</text>
+</g>
+<g>
+<title>Row 2, key 7: D3: note, half slot 1, channel 2</title>
+<rect x="874" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="964" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 1</text>
+<text x="924.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">D3</text>
+<text x="924.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s1</text>
+</g>
+<g>
+<title>Row 2, key 8: E3: note, half slot 2, channel 2</title>
+<rect x="982" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1072" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 2</text>
+<text x="1032.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">E3</text>
+<text x="1032.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s2</text>
+</g>
+<g>
+<title>Row 2, key 9: F3: note, half slot 3, channel 2</title>
+<rect x="1090" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1180" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 3</text>
+<text x="1140.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">F3</text>
+<text x="1140.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s3</text>
+</g>
+<g>
+<title>Row 2, key 10: G3: note, half slot 4, channel 2</title>
+<rect x="1198" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1288" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 4</text>
+<text x="1248.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">G3</text>
+<text x="1248.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s4</text>
+</g>
+<g>
+<title>Row 2, key 11: A3: note, half slot 5, channel 2</title>
+<rect x="1306" y="310" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1396" y="328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10" font-weight="normal" fill="#e8f6ff" text-anchor="end" opacity="0.62">slot 5</text>
+<text x="1356.0" y="356" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">A3</text>
+<text x="1356.0" y="378" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">s5</text>
+</g>
+<path d="M130,114 H762 V400 H130 A16,16 0 0 1 114,384 V130 A16,16 0 0 1 130,114 Z" fill="none" stroke="#007dff" stroke-width="4"/>
+<path d="M762,114 H1394 A16,16 0 0 1 1410,130 V384 A16,16 0 0 1 1394,400 H762 Z" fill="none" stroke="#ffe100" stroke-width="4"/>
+<text x="28" y="444" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 3</text>
+<text x="28" y="464" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" fill="#819bb0" text-anchor="start" opacity="1">function row</text>
+<g>
+<title>Row 3, key 0: vA: base/4 = 16 at base 64</title>
+<rect x="118" y="406" width="100" height="86" rx="12" fill="#ff0020" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">vA</text>
+<text x="168.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">base/4 = 16</text>
+</g>
+<g>
+<title>Row 3, key 1: vB: base/2 = 32 at base 64</title>
+<rect x="226" y="406" width="100" height="86" rx="12" fill="#ffeb00" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">vB</text>
+<text x="276.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">base/2 = 32</text>
+</g>
+<g>
+<title>Row 3, key 2: vC: min(127, base×1.5) = 96 at base 64</title>
+<rect x="334" y="406" width="100" height="86" rx="12" fill="#eb00b4" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">vC</text>
+<text x="384.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">base×1.5 = 96</text>
+</g>
+<g>
+<title>Row 3, key 3: vD: min(127, base×2) = 127 at base 64</title>
+<rect x="442" y="406" width="100" height="86" rx="12" fill="#ff9100" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">vD</text>
+<text x="492.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="9.5" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.92">min(127,base×2)=127</text>
+</g>
+<g>
+<title>Row 3, key 4: SOST: hold for sostenuto pedal CC66=127</title>
+<rect x="550" y="406" width="100" height="86" rx="12" fill="#a000ff" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">SOST</text>
+<text x="600.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">CC66 pedal</text>
+</g>
+<g>
+<title>Row 3, keys 5-6 (2u spacebar): MODE: hold for momentary Pitch config, tap to lock/cycle config pages</title>
+<rect x="658" y="406" width="208" height="86" rx="12" fill="#00e1ff" stroke="#081722" stroke-width="1.5"/>
+<text x="762.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">MODE</text>
+<text x="762.0" y="462" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.5" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.9">hold: momentary Pitch config</text>
+<text x="762.0" y="476" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="10.5" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.9">tap: lock / cycle config pages</text>
+</g>
+<g>
+<title>Row 3, key 7: SUS: hold for sustain pedal CC64=127</title>
+<rect x="874" y="406" width="100" height="86" rx="12" fill="#ff6ebe" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">SUS</text>
+<text x="924.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">CC64 pedal</text>
+</g>
+<g>
+<title>Row 3, key 8: MOD: hold for modulation CC1 ramp to 127</title>
+<rect x="982" y="406" width="100" height="86" rx="12" fill="#beff00" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">MOD</text>
+<text x="1032.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">CC1 ramp</text>
+</g>
+<g>
+<title>Row 3, key 9: PB-: hold to bend pitch down</title>
+<rect x="1090" y="406" width="100" height="86" rx="12" fill="#7300ff" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">PB-</text>
+<text x="1140.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#e8f6ff" text-anchor="middle" opacity="0.88">bend down</text>
+</g>
+<g>
+<title>Row 3, key 10: PB+: hold to bend pitch up</title>
+<rect x="1198" y="406" width="100" height="86" rx="12" fill="#ffd200" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">PB+</text>
+<text x="1248.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">bend up</text>
+</g>
+<g>
+<title>Row 3, key 11: SOFT: hold for soft pedal CC67=127</title>
+<rect x="1306" y="406" width="100" height="86" rx="12" fill="#ff008c" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="445" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">SOFT</text>
+<text x="1356.0" y="467" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="500" fill="#05141e" text-anchor="middle" opacity="0.88">CC67 pedal</text>
+</g>
+<rect x="36" y="522" width="1388" height="154" rx="14" fill="#0f1a24" stroke="#243546" stroke-width="1.5"/>
+<rect x="60" y="538" width="18" height="18" rx="4" fill="#0f1a24" stroke="#007dff" stroke-width="3"/>
+<text x="86" y="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="normal" fill="#d9e8f5" text-anchor="start" opacity="1">first half: left columns 0–5 · channel 1</text>
+<rect x="430" y="538" width="18" height="18" rx="4" fill="#0f1a24" stroke="#ffe100" stroke-width="3"/>
+<text x="456" y="552" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="normal" fill="#d9e8f5" text-anchor="start" opacity="1">second half: right columns 6–11 · channel 2</text>
+<text x="60" y="584" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.2" font-weight="normal" fill="#a9c4da" text-anchor="start" opacity="1">Both halves play the same 18-note sequence. Example: C Major, root C, base octave 4 gives C3–F5 on every key of each half.</text>
+<text x="60" y="605" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.2" font-weight="normal" fill="#a9c4da" text-anchor="start" opacity="1">HALF off = channel keys edit first/left half channel; HALF on = second/right half channel. SPLIT toggles split mode.</text>
+<text x="60" y="626" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.2" font-weight="normal" fill="#a9c4da" text-anchor="start" opacity="1">Split off: all 36 keys play the full 36-note sequence on the first/left half channel. Root, scale, base octave, and base velocity are shared.</text>
+<text x="60" y="647" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.2" font-weight="normal" fill="#a9c4da" text-anchor="start" opacity="1">MIDI config screen is unchanged except SPLIT (row 3 col 0) and HALF (row 3 col 1) are added. Note LEDs keep their normal note/root colors.</text>
+</svg>

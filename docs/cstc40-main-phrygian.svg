@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="470" viewBox="0 0 1460 470" role="img" aria-label="CSTC40 main layer example with the Phrygian scale, root C, and base octave 4">
+<rect x="0" y="0" width="1460" height="470" rx="0" fill="#0b1118" stroke="#081722" stroke-width="1.5"/>
+<text x="28" y="76.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 0</text>
+<rect x="118" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">F5</text>
+<rect x="226" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G5</text>
+<rect x="334" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G#5</text>
+<rect x="442" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">A#5</text>
+<rect x="550" y="28" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#03161e" text-anchor="middle" opacity="1">C6</text>
+<rect x="658" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="708.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">C#6</text>
+<rect x="766" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="816.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">D#6</text>
+<rect x="874" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">F6</text>
+<rect x="982" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G6</text>
+<rect x="1090" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G#6</text>
+<rect x="1198" y="28" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">A#6</text>
+<rect x="1306" y="28" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="80.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#03161e" text-anchor="middle" opacity="1">C7</text>
+<text x="28" y="172.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 1</text>
+<rect x="118" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G#3</text>
+<rect x="226" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">A#3</text>
+<rect x="334" y="124" width="100" height="86" rx="12" fill="#00d74b" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#032416" text-anchor="middle" opacity="1">C4</text>
+<rect x="442" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">C#4</text>
+<rect x="550" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">D#4</text>
+<rect x="658" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="708.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">F4</text>
+<rect x="766" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="816.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G4</text>
+<rect x="874" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G#4</text>
+<rect x="982" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">A#4</text>
+<rect x="1090" y="124" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#03161e" text-anchor="middle" opacity="1">C5</text>
+<rect x="1198" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">C#5</text>
+<rect x="1306" y="124" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="176.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">D#5</text>
+<text x="28" y="268.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 2</text>
+<rect x="118" y="220" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#03161e" text-anchor="middle" opacity="1">C2</text>
+<rect x="226" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">C#2</text>
+<rect x="334" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">D#2</text>
+<rect x="442" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">F2</text>
+<rect x="550" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G2</text>
+<rect x="658" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="708.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G#2</text>
+<rect x="766" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="816.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">A#2</text>
+<rect x="874" y="220" width="100" height="86" rx="12" fill="#007dff" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#03161e" text-anchor="middle" opacity="1">C3</text>
+<rect x="982" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">C#3</text>
+<rect x="1090" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">D#3</text>
+<rect x="1198" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">F3</text>
+<rect x="1306" y="220" width="100" height="86" rx="12" fill="#200034" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="272.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="26" font-weight="700" fill="#eaf7ff" text-anchor="middle" opacity="1">G3</text>
+<text x="28" y="364.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#cfe2f2" text-anchor="start" opacity="1">ROW 3</text>
+<rect x="118" y="316" width="100" height="86" rx="12" fill="#ff0020" stroke="#081722" stroke-width="1.5"/>
+<text x="168.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">vA</text>
+<rect x="226" y="316" width="100" height="86" rx="12" fill="#ffeb00" stroke="#081722" stroke-width="1.5"/>
+<text x="276.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">vB</text>
+<rect x="334" y="316" width="100" height="86" rx="12" fill="#eb00b4" stroke="#081722" stroke-width="1.5"/>
+<text x="384.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">vC</text>
+<rect x="442" y="316" width="100" height="86" rx="12" fill="#ff9100" stroke="#081722" stroke-width="1.5"/>
+<text x="492.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">vD</text>
+<rect x="550" y="316" width="100" height="86" rx="12" fill="#a000ff" stroke="#081722" stroke-width="1.5"/>
+<text x="600.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">SOST</text>
+<rect x="658" y="316" width="208" height="86" rx="12" fill="#00e1ff" stroke="#081722" stroke-width="1.5"/>
+<text x="762.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">MODE</text>
+<rect x="874" y="316" width="100" height="86" rx="12" fill="#ff6ebe" stroke="#081722" stroke-width="1.5"/>
+<text x="924.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">SUS</text>
+<rect x="982" y="316" width="100" height="86" rx="12" fill="#beff00" stroke="#081722" stroke-width="1.5"/>
+<text x="1032.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">MOD</text>
+<rect x="1090" y="316" width="100" height="86" rx="12" fill="#7300ff" stroke="#081722" stroke-width="1.5"/>
+<text x="1140.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#e8f6ff" text-anchor="middle" opacity="1">PB-</text>
+<rect x="1198" y="316" width="100" height="86" rx="12" fill="#ffd200" stroke="#081722" stroke-width="1.5"/>
+<text x="1248.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="25" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">PB+</text>
+<rect x="1306" y="316" width="100" height="86" rx="12" fill="#ff008c" stroke="#081722" stroke-width="1.5"/>
+<text x="1356.0" y="367.0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700" fill="#05141e" text-anchor="middle" opacity="1">SOFT</text>
+<text x="28" y="450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="500" fill="#9db6cb" text-anchor="start">Example with the Phrygian scale, root C, base octave 4, base velocity 64 (vD = 127)</text>
+</svg>
