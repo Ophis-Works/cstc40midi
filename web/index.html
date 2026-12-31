@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSTC40 MIDI: Flasher &amp; Simulator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>CSTC40 MIDI</h1>
+      <p class="subtitle">Browser flasher and Web MIDI simulator. Serve this folder from <code>localhost</code> (or HTTPS) so WebUSB, File System Access, and Web MIDI are available.</p>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab-btn" role="tab" data-tab="flasher" aria-selected="true">Flasher</button>
+      <button class="tab-btn" role="tab" data-tab="simulator" aria-selected="false">Simulator</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================= FLASHER ============================= -->
+    <section id="tab-flasher" class="tab-panel active" role="tabpanel">
+      <div class="panel-head">
+        <h2>Firmware flasher</h2>
+        <p>Upload a compiled firmware version (the QMK output file). <strong>rev1/rev2</strong> use a STM32 DFU <code>.bin</code> over <strong>WebUSB</strong>; <strong>rev3</strong> uses a tinyuf2 <code>.uf2</code> written to the UF2 bootloader drive with the <strong>File System Access API</strong>.</p>
+      </div>
+
+      <div id="flash-capabilities" class="capabilities"></div>
+
+      <div class="flash-grid">
+        <div class="card">
+          <h3>1. Firmware &amp; revision</h3>
+          <label id="drop-zone" class="drop-zone" for="firmware-file">
+            <span class="drop-title">Upload firmware version</span>
+            <span class="drop-sub">Drop a <code>.bin</code> (rev1/rev2) or <code>.uf2</code> (rev3) here, or click to choose a file</span>
+            <input id="firmware-file" type="file" accept=".bin,.uf2,application/octet-stream">
+          </label>
+          <p id="file-info" class="file-info">No firmware uploaded yet.</p>
+
+          <label class="field-label" for="flash-rev">Board revision</label>
+          <select id="flash-rev" class="field-input"></select>
+          <p class="hint">Not sure which revision? Check the PCB: rev1 has a USB daughterboard; rev2 has integrated USB + IS31FL3733 LED driver; rev3 is “FXTwink” with WS2812 LEDs and UF2 bootloader. On QMK/VIA firmware, <code>lsusb -d 586a:0040 -v | grep bcdDevice</code> reports 1.00 / 2.00 / 3.00.</p>
+        </div>
+
+        <div class="card">
+          <h3>2. Flash</h3>
+          <button id="flash-btn" class="primary" type="button" disabled>Flash firmware</button>
+          <div class="progress" aria-label="Flash progress">
+            <div id="flash-progress-bar" class="progress-bar"></div>
+          </div>
+          <div id="flash-progress-text" class="progress-text"></div>
+          <div class="log-head">
+            <span>Log</span>
+            <button id="flash-clear-log" type="button" class="link-btn">clear</button>
+          </div>
+          <pre id="flash-log" class="log" aria-live="polite"></pre>
+        </div>
+      </div>
+
+      <div class="card notes">
+        <h3>Bootloader entry</h3>
+        <ul>
+          <li><strong>rev1 / rev2 (stm32-dfu):</strong> hold the top-left key while plugging in (Bootmagic Lite), or use the physical reset/BOOT0 button. The board must appear as USB device <code>0483:df11</code>. On Linux, install QMK's udev rules; on Windows, WinUSB/libusb may be needed for the DFU device. On rev2, holding the <code>R</code> position during boot can help DFU entry (pin A10 quirk).</li>
+          <li><strong>rev3 (tinyuf2):</strong> put the board into UF2 bootloader mode (physical reset); a removable drive appears. Click “Flash firmware”, then pick that drive in the browser picker. It must contain <code>INFO_UF2.TXT</code>; the browser writes <code>firmware.uf2</code> to it.</li>
+          <li><strong>Bootmagic resets EEPROM:</strong> entering the bootloader by holding the top-left key clears persisted settings (scale/root/base octave/channel return to defaults). Use the physical reset button to preserve settings.</li>
+          <li>Browsers: use desktop <strong>Chrome</strong> or <strong>Edge</strong> for WebUSB and File System Access. If a browser lacks File System Access, manually copy the <code>.uf2</code> onto the UF2 drive.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================ SIMULATOR ============================ -->
+    <section id="tab-simulator" class="tab-panel" role="tabpanel">
+      <div class="panel-head">
+        <h2>Web MIDI simulator</h2>
+        <p>Click the on-screen keys or use your computer keyboard. Same layout, scale mapping, velocity modifiers, split mode, and config pages as the firmware. <strong>MODE</strong> cycles <em>Play → Pitch → MIDI config → Play</em>. Velocity keys are momentary modifiers like firmware: hold one while pressing notes (touch or computer keyboard). The other function keys latch on click (toggle) for mouse use; physical firmware keys are momentary.</p>
+      </div>
+
+      <div class="sim-toolbar">
+        <button id="midi-enable" type="button">Enable Web MIDI</button>
+        <label class="inline-label" for="midi-output">Output</label>
+        <select id="midi-output" class="field-input"></select>
+        <span id="midi-status" class="midi-status">Web MIDI not enabled. Messages will be logged only.</span>
+        <span class="spacer"></span>
+        <button id="sim-panic" type="button" class="danger">PANIC</button>
+        <button id="sim-reset" type="button">RST defaults</button>
+      </div>
+
+      <div class="keyboard-map" aria-label="Computer keyboard mapping">
+        <div><strong>Keyboard</strong></div>
+        <div><span class="km-row">Row 0</span> <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd> <kbd>5</kbd> <kbd>6</kbd> <kbd>7</kbd> <kbd>8</kbd> <kbd>9</kbd> <kbd>0</kbd> <kbd>-</kbd> <kbd>=</kbd></div>
+        <div><span class="km-row">Row 1</span> <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> <kbd>T</kbd> <kbd>Y</kbd> <kbd>U</kbd> <kbd>I</kbd> <kbd>O</kbd> <kbd>P</kbd> <kbd>[</kbd> <kbd>]</kbd></div>
+        <div><span class="km-row">Row 2</span> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd> <kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>;</kbd> <kbd>'</kbd> <kbd>\</kbd></div>
+        <div><span class="km-row">Row 3</span> <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> &nbsp;<kbd>Space</kbd> (MODE)&nbsp; <kbd>N</kbd> <kbd>M</kbd> <kbd>,</kbd> <kbd>.</kbd> <kbd>/</kbd></div>
+      </div>
+
+      <div class="sim-board-wrap">
+        <div id="sim-board" class="sim-board" aria-label="CSTC40 simulator grid"></div>
+      </div>
+
+      <div id="sim-status" class="sim-status"></div>
+
+      <details class="card log-card" open>
+        <summary>MIDI message log</summary>
+        <pre id="midi-log" class="log"></pre>
+      </details>
+
+      <div class="card notes">
+        <h3>Play layer</h3>
+        <p>Top 3×12 = 36 scale notes as one continuous ascending scale run from bottom-left to top-right: columns advance one scale step; <strong>lowest note = row 2 key 0</strong>; row 2 continues on row 1; row 1 continues on row 0; <strong>highest note = row 0 key 11</strong> (no repeated notes). Moving up a row = +12 scale degrees (for Chromatic that is exactly +1 octave). Row 3 is the function row. <strong>Base octave = the octave of the root note nearest the middle of the 36-note sequence</strong> (ties choose the first root), selectable −1…8, default 4. Bottom row: <code>vA vB vC vD SOST | MODE | SUS MOD PB- PB+ SOFT</code>. Base velocity is selectable on MIDI config row 2: <code>8 16 24 32 48 64 96</code> (default <strong>64</strong>). Hold modifiers compute from the base: <code>vA</code> = base/4 (integer division), <code>vB</code> = base/2, <code>vC</code> = min(127, base×1.5), <code>vD</code> = min(127, base×2); values are clamped to MIDI 0–127 and always active. At the default base 64, <code>vD</code> = 127. Note LEDs: non-root dim violet at lowest brightness, other roots blue, the base octave root (middle root) <strong>green</strong>; no white. Config screens: unselected options lowest brightness, selected options white.</p>
+        <h3>Config pages</h3>
+        <p><strong>Pitch:</strong> row 0 root C…B · row 1 scales (Chromatic, Major, Natural Minor, Harmonic Minor, Dorian, Phrygian, Lydian, Mixolydian, Locrian, Major Pentatonic, Minor Pentatonic, Blues) · row 2 cols 0–9 base octave −1…8 (octave of the middle root). RST (hold 1 s) and PANIC are always the two bottom-right keys (row 3 cols 10 and 11).</p>
+        <p><strong>MIDI:</strong> row 0 channels 1–12 · row 1 cols 0–3 channels 13–16 · row 2 cols 0–6 base velocity 8 16 24 32 48 64 96 · row 3 col 0 <strong>SPLIT</strong> toggles split mode, col 1 <strong>HALF</strong> switches the channel edit target: off = first/left half, on = second/right half. RST and PANIC are always the two bottom-right keys (row 3 cols 10 and 11). Selected options are white; unselected options are lowest brightness; held notes keep the pitch/channel they started on. Channel keys always edit the selected half: HALF off edits the first half channel, HALF on edits the second half channel. With split off all 36 keys play the full 36-note sequence on the first/left half channel; with split on, left columns 0–5 and right columns 6–11 are each an 18-key 3×6 half playing the same 18-note sequence on the first/left and second/right half channels (defaults first/left 1, second/right 2). Root, scale, base octave, base velocity, and Pitch config settings are shared by both halves.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>CSTC40 MIDI firmware: keys, build and flashing docs are in <code>README.md</code>.</span>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
